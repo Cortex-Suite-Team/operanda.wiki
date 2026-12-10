@@ -1,74 +1,29 @@
 # Operanda Documentation
 
+**Organize your company. Assign work. Manage execution.**
+
 Welcome to the official Operanda documentation.
 
-**Operanda** is an integrated work management platform for small and medium-sized enterprises (SMEs), combining organizational design, business process automation, and Kanban-based task execution.
+## User Guide
 
-Operanda connects organizational structure, management responsibilities, business processes, and everyday work within a single environment.
+Learn how to create an organization, connect employees, issue direct assignments, design business processes and manage everyday work.
 
-## Core Components
+[Read the User Guide](https://github.com/Cortex-Suite-Team/operanda/blob/main/docs/user-guide/USER_GUIDE.md)
 
-| Component | Description |
-|---|---|
-| Organization Designer | Design organizational structures, positions, mandates, responsibilities, and employee assignments. |
-| Process Designer | Model business processes, define states, transitions, triggers, and task forms. |
-| Workspace | Manage direct assignments, execute business processes, and organize work using Kanban boards. |
+## Administration Guide
 
-## Documentation
+Install, configure, maintain and update your self-hosted Operanda instance. Manage users, authentication, email, backups and recovery.
 
-### Getting Started
+[Read the Administration Guide](https://github.com/Cortex-Suite-Team/operanda/blob/main/docs/admin-guide/ADMINISTRATION_GUIDE.md)
 
-- [[Introduction to Operanda]]
-- [[Core Concepts]]
-- [[Quick Start Guide]]
+## Integration Guide
 
-### Installation and Maintenance
+Integrate external applications and software executors using the Operanda REST API, file exchange and webhooks.
 
-- [[System Requirements]]
-- [[Installation Guide]]
-- [[Product Registration]]
-- [[Configuration]]
-- [[Product Updates]]
-- [[Backup and Recovery]]
-
-### User Guide
-
-- [[Organization Designer]]
-- [[Positions and Mandates]]
-- [[User Management]]
-- [[Roles and Permissions]]
-- [[Process Designer]]
-- [[Business Process Triggers]]
-- [[Workspace]]
-- [[Direct Assignments]]
-- [[Task Management]]
-
-### Integration
-
-- [[REST API]]
-- [[Authentication]]
-- [[Webhooks]]
-- [[External Executors]]
-
-### Support
-
-- [[Frequently Asked Questions]]
-- [[Troubleshooting]]
-
-## Resources
-
-- [Product Repository](https://github.com/Cortex-Suite-Team/operanda)
-- [Releases and Downloads](https://github.com/Cortex-Suite-Team/operanda/releases)
-- [Report an Issue](https://github.com/Cortex-Suite-Team/operanda/issues)
-- [Community Discussions](https://github.com/Cortex-Suite-Team/operanda/discussions)
-
-## License
-
-Operanda is distributed under the
-[Elastic License 2.0](https://github.com/Cortex-Suite-Team/operanda/blob/main/LICENSE).
+[Read the Integration Guide](https://github.com/Cortex-Suite-Team/operanda/blob/main/docs/integration-guide/INTEGRATION_GUIDE.md)
 
 ---
 
-**Operanda — From organizational design to everyday execution.**
-
-A product by Cortex Suite Team.
+- [Downloads and releases](https://github.com/Cortex-Suite-Team/operanda/releases)
+- [Report an issue](https://github.com/Cortex-Suite-Team/operanda/issues)
+- [Community discussions](https://github.com/Cortex-Suite-Team/operanda/discussions)
